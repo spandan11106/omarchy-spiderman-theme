@@ -13,7 +13,7 @@ A dark, high-contrast Spider-Man inspired theme for [Omarchy](https://omarchy.or
   <tr>
     <td><img src="backgrounds/spider4.jpg" width="260"></td>
     <td><img src="backgrounds/spider5.jpg" width="260"></td>
-    <td></td>
+    <td><img src="backgrounds/spider6.jpg" width="260"></td>
   </tr>
 </table>
 
