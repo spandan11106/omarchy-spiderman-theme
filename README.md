@@ -2,7 +2,20 @@
 
 A dark, high-contrast Spider-Man inspired theme for [Omarchy](https://omarchy.org/), with red/crimson accents on a black base.
 
-![preview](backgrounds/spider2.jpg)
+## Wallpapers
+
+<table>
+  <tr>
+    <td><img src="backgrounds/spider.jpg"  width="260"></td>
+    <td><img src="backgrounds/spider2.jpg" width="260"></td>
+    <td><img src="backgrounds/spider3.jpg" width="260"></td>
+  </tr>
+  <tr>
+    <td><img src="backgrounds/spider4.jpg" width="260"></td>
+    <td><img src="backgrounds/spider5.jpg" width="260"></td>
+    <td></td>
+  </tr>
+</table>
 
 ## Install
 
