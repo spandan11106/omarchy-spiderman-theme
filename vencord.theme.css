@@ -1,0 +1,29 @@
+/**
+* @name base16 Discord
+* @author @bypass_
+* @version 0.1.0
+* @description Built using Aether and Pywal
+* @source https://github.com/imbypass/base16-Discord
+**/
+
+/* import the parent */
+@import url('https://imbypass.github.io/base16-discord/omarchy-discord.theme.css');
+
+:root {
+    --color00: #000000;
+    --color01: #c47d78;
+    --color02: #f8ab7c;
+    --color03: #ffd2a4;
+    --color04: #ab6383;
+    --color05: #e9889a;
+    --color06: #ffc36b;
+    --color07: #FEFEFE;
+    --color08: #686163;
+    --color09: #e58c86;
+    --color10: #ffbb7c;
+    --color11: #ffcd94;
+    --color12: #ca7299;
+    --color13: #ff93ac;
+    --color14: #ffd562;
+    --color15: #fff1f0;
+}
